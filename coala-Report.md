@@ -18,7 +18,7 @@ Which file extensions did you enable linting, and which bears were used?
 
 Which file types are not supported?
 
-<None>
+None
 
 Which file types had errors? **.py, **.yml
 
