@@ -3,9 +3,8 @@ Status: Red
 
 Travis build https://travis-ci.org/shriya999/flashbake/builds/253519398
 
-| Category  | clbin.com links | 
-| --------  | --------------- | 
-| ``sans-whitespace.diff``  | https://clbin.com/M1Vb4 | 
-| ``with-whitespace.diff``  | https://clbin.com/WVevT | 
+| Category  | clbin.com links | Branch links 
+| --------  | --------------- | -------------
+| ``sans-whitespace.diff``  | https://clbin.com/M1Vb4 |https://github.com/shriya999/flashbake/blob/9e9e8dd9c8cf3b631b2af846af36634b335718f7/sans-whitespace.txt 
+| ``with-whitespace.diff``  | https://clbin.com/WVevT |https://github.com/shriya999/flashbake/blob/9e9e8dd9c8cf3b631b2af846af36634b335718f7/with-whitespace.txt 
 
-Links for patches  https://github.com/commandline/flashbake/compare/master...shriya999:coala-ci-patches?expand=1#diff-55e3981e479805aa3da6d6f6c2a63223
